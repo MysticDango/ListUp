@@ -1,0 +1,248 @@
+@import url('https://fonts.cdnfonts.com/css/pp-pangaia');
+
+:root {
+    --primary-color: #007bff;
+    --font-color: #333;
+    --border-radius: 10px;
+    --bg-color: #f8f9fa;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: Arial, sans-serif;
+    color: var(--font-color);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: 'PP Pangaia', sans-serif;
+}
+
+.card-controller {
+    background-color: white;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+.task-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.filter-btn{
+    display: flex;
+}
+
+.task-card {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 2px solid var(--primary-color);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.task-header h2 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.task-status {
+    font-size: 14px;
+    padding: 5px 10px;
+    background-color: #e9ecef;
+    border-radius: var(--border-radius);
+}
+
+.task-description {
+    font-size: 14px;
+    margin: 10px 0;
+    color: #555;
+}
+
+.task-details,
+.task-data,
+.task-respon {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.task-details strong,
+.task-data strong,
+.task-responsable strong {
+    color: var(--primary-color);
+}
+
+.task-delete,
+.task-edit {
+    margin-top: 10px;
+}
+
+.task-delete button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.task-delete button:hover {
+    background-color: #b02a37;
+}
+
+.task-edit a {
+    background-color: #ffc107;
+    color: black;
+    padding: 6px 12px;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.task-edit a:hover {
+    background-color: #e0a800;
+    color: white;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.button a {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.button a:hover {
+    background-color: #0056b3;
+}
+
+@media (max-width: 768px) {
+    .task-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+.task-actions {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.task-summary {
+    display: grid;
+    grid-template-columns: 1fr 120px 140px 30px;
+    align-items: center;
+    padding: 10px 5px;
+    cursor: pointer;
+}
+
+.col-title h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.col-priority, .col-status {
+    text-align: center;
+    font-weight: bold;
+}
+
+.priority-label {
+    color: #444;
+}
+
+.status-label {
+    background: #e9ecef;
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.col-icon {
+    text-align: center;
+}
+
+.toggle-icon {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.task-content {
+    display: none;
+    padding: 15px 0 5px 0;
+}
+
+.task-card.open .task-content {
+    display: block;
+}
+
+.task-card.open .toggle-icon {
+    transform: rotate(180deg);
+}
+
+.pagination {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.page-btn {
+    padding: 6px 12px;
+    background: #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.page-btn.active {
+    background: #0d6efd;
+    color: white;
+}
+
+.logout-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.logout-btn button {
+    padding: 6px 12px;
+}
+
+
+
+
